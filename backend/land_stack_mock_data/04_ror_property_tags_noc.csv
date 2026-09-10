@@ -1,0 +1,101 @@
+ulpin,ror_status,ror_reference,property_tags,noc_status,noc_reference,last_record_update,data_source
+SYN-MP-SYN-01-001-001,Active,ROR-SYN-00001,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00001,2026-02-02,Synthetic Land Records API
+SYN-MP-SYN-01-001-002,Active,ROR-SYN-00002,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00002,2026-03-03,Synthetic Land Records API
+SYN-MP-SYN-01-001-003,Active,ROR-SYN-00003,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00003,2026-04-04,Synthetic Land Records API
+SYN-MP-SYN-01-001-004,Active,ROR-SYN-00004,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00004,2026-05-05,Synthetic Land Records API
+SYN-MP-SYN-01-001-005,Active,ROR-SYN-00005,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00005,2026-06-06,Synthetic Land Records API
+SYN-MP-SYN-01-001-006,Active,ROR-SYN-00006,commercial|standard_plot|road_access,NOC Clear,NOC-SYN-00006,2026-07-07,Synthetic Land Records API
+SYN-MP-SYN-01-001-007,Active,ROR-SYN-00007,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00007,2026-08-08,Synthetic Land Records API
+SYN-MP-SYN-01-001-008,Active,ROR-SYN-00008,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00008,2026-01-09,Synthetic Land Records API
+SYN-MP-SYN-01-001-009,Active,ROR-SYN-00009,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00009,2026-02-10,Synthetic Land Records API
+SYN-MP-SYN-01-001-010,Active,ROR-SYN-00010,commercial|corner_plot|local_access,NOC Pending,NOC-SYN-00010,2026-03-11,Synthetic Land Records API
+SYN-MP-SYN-01-001-011,Active,ROR-SYN-00011,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00011,2026-04-12,Synthetic Land Records API
+SYN-MP-SYN-01-001-012,Active,ROR-SYN-00012,residential|standard_plot|road_access,NOC Clear,NOC-SYN-00012,2026-05-13,Synthetic Land Records API
+SYN-MP-SYN-01-001-013,Mutation Pending,ROR-SYN-00013,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00013,2026-06-14,Synthetic Land Records API
+SYN-MP-SYN-01-001-014,Active,ROR-SYN-00014,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00014,2026-07-15,Synthetic Land Records API
+SYN-MP-SYN-01-001-015,Active,ROR-SYN-00015,mixed_use|standard_plot|local_access,NOC Required,NOC-SYN-00015,2026-08-16,Synthetic Land Records API
+SYN-MP-SYN-01-001-016,Active,ROR-SYN-00016,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00016,2026-01-17,Synthetic Land Records API
+SYN-MP-SYN-01-001-017,Under Verification,ROR-SYN-00017,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00017,2026-02-18,Synthetic Land Records API
+SYN-MP-SYN-01-001-018,Active,ROR-SYN-00018,commercial|standard_plot|road_access,NOC Clear,NOC-SYN-00018,2026-03-19,Synthetic Land Records API
+SYN-MP-SYN-01-001-019,Active,ROR-SYN-00019,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00019,2026-04-20,Synthetic Land Records API
+SYN-MP-SYN-01-001-020,Active,ROR-SYN-00020,residential|corner_plot|local_access,NOC Pending,NOC-SYN-00020,2026-05-21,Synthetic Land Records API
+SYN-MP-SYN-01-002-001,Active,ROR-SYN-00021,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00021,2026-06-22,Synthetic Land Records API
+SYN-MP-SYN-01-002-002,Active,ROR-SYN-00022,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00022,2026-07-23,Synthetic Land Records API
+SYN-MP-SYN-01-002-003,Active,ROR-SYN-00023,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00023,2026-08-24,Synthetic Land Records API
+SYN-MP-SYN-01-002-004,Active,ROR-SYN-00024,residential|standard_plot|road_access,NOC Clear,NOC-SYN-00024,2026-01-25,Synthetic Land Records API
+SYN-MP-SYN-01-002-005,Active,ROR-SYN-00025,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00025,2026-02-26,Synthetic Land Records API
+SYN-MP-SYN-01-002-006,Mutation Pending,ROR-SYN-00026,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00026,2026-03-27,Synthetic Land Records API
+SYN-MP-SYN-01-002-007,Active,ROR-SYN-00027,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00027,2026-04-01,Synthetic Land Records API
+SYN-MP-SYN-01-002-008,Active,ROR-SYN-00028,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00028,2026-05-02,Synthetic Land Records API
+SYN-MP-SYN-01-002-009,Active,ROR-SYN-00029,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00029,2026-06-03,Synthetic Land Records API
+SYN-MP-SYN-01-002-010,Active,ROR-SYN-00030,commercial|corner_plot|road_access,NOC Required,NOC-SYN-00030,2026-07-04,Synthetic Land Records API
+SYN-MP-SYN-01-002-011,Active,ROR-SYN-00031,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00031,2026-08-05,Synthetic Land Records API
+SYN-MP-SYN-01-002-012,Active,ROR-SYN-00032,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00032,2026-01-06,Synthetic Land Records API
+SYN-MP-SYN-01-002-013,Active,ROR-SYN-00033,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00033,2026-02-07,Synthetic Land Records API
+SYN-MP-SYN-01-002-014,Under Verification,ROR-SYN-00034,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00034,2026-03-08,Synthetic Land Records API
+SYN-MP-SYN-01-002-015,Active,ROR-SYN-00035,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00035,2026-04-09,Synthetic Land Records API
+SYN-MP-SYN-01-002-016,Active,ROR-SYN-00036,residential|standard_plot|road_access,NOC Clear,NOC-SYN-00036,2026-05-10,Synthetic Land Records API
+SYN-MP-SYN-01-002-017,Active,ROR-SYN-00037,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00037,2026-06-11,Synthetic Land Records API
+SYN-MP-SYN-01-002-018,Active,ROR-SYN-00038,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00038,2026-07-12,Synthetic Land Records API
+SYN-MP-SYN-01-002-019,Mutation Pending,ROR-SYN-00039,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00039,2026-08-13,Synthetic Land Records API
+SYN-MP-SYN-01-002-020,Active,ROR-SYN-00040,residential|corner_plot|local_access,NOC Pending,NOC-SYN-00040,2026-01-14,Synthetic Land Records API
+SYN-RJ-SYN-01-003-001,Active,ROR-SYN-00041,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00041,2026-02-15,Synthetic Land Records API
+SYN-RJ-SYN-01-003-002,Active,ROR-SYN-00042,commercial|standard_plot|road_access,NOC Clear,NOC-SYN-00042,2026-03-16,Synthetic Land Records API
+SYN-RJ-SYN-01-003-003,Active,ROR-SYN-00043,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00043,2026-04-17,Synthetic Land Records API
+SYN-RJ-SYN-01-003-004,Active,ROR-SYN-00044,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00044,2026-05-18,Synthetic Land Records API
+SYN-RJ-SYN-01-003-005,Active,ROR-SYN-00045,agricultural|standard_plot|local_access,NOC Required,NOC-SYN-00045,2026-06-19,Synthetic Land Records API
+SYN-RJ-SYN-01-003-006,Active,ROR-SYN-00046,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00046,2026-07-20,Synthetic Land Records API
+SYN-RJ-SYN-01-003-007,Active,ROR-SYN-00047,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00047,2026-08-21,Synthetic Land Records API
+SYN-RJ-SYN-01-003-008,Active,ROR-SYN-00048,residential|standard_plot|road_access,NOC Clear,NOC-SYN-00048,2026-01-22,Synthetic Land Records API
+SYN-RJ-SYN-01-003-009,Active,ROR-SYN-00049,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00049,2026-02-23,Synthetic Land Records API
+SYN-RJ-SYN-01-003-010,Active,ROR-SYN-00050,commercial|corner_plot|local_access,NOC Pending,NOC-SYN-00050,2026-03-24,Synthetic Land Records API
+SYN-RJ-SYN-01-003-011,Under Verification,ROR-SYN-00051,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00051,2026-04-25,Synthetic Land Records API
+SYN-RJ-SYN-01-003-012,Mutation Pending,ROR-SYN-00052,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00052,2026-05-26,Synthetic Land Records API
+SYN-RJ-SYN-01-003-013,Active,ROR-SYN-00053,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00053,2026-06-27,Synthetic Land Records API
+SYN-RJ-SYN-01-003-014,Active,ROR-SYN-00054,commercial|standard_plot|road_access,NOC Clear,NOC-SYN-00054,2026-07-01,Synthetic Land Records API
+SYN-RJ-SYN-01-003-015,Active,ROR-SYN-00055,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00055,2026-08-02,Synthetic Land Records API
+SYN-RJ-SYN-01-003-016,Active,ROR-SYN-00056,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00056,2026-01-03,Synthetic Land Records API
+SYN-RJ-SYN-01-003-017,Active,ROR-SYN-00057,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00057,2026-02-04,Synthetic Land Records API
+SYN-RJ-SYN-01-003-018,Active,ROR-SYN-00058,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00058,2026-03-05,Synthetic Land Records API
+SYN-RJ-SYN-01-003-019,Active,ROR-SYN-00059,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00059,2026-04-06,Synthetic Land Records API
+SYN-RJ-SYN-01-003-020,Active,ROR-SYN-00060,residential|corner_plot|road_access,NOC Required,NOC-SYN-00060,2026-05-07,Synthetic Land Records API
+SYN-MH-SYN-01-004-001,Active,ROR-SYN-00061,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00061,2026-06-08,Synthetic Land Records API
+SYN-MH-SYN-01-004-002,Active,ROR-SYN-00062,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00062,2026-07-09,Synthetic Land Records API
+SYN-MH-SYN-01-004-003,Active,ROR-SYN-00063,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00063,2026-08-10,Synthetic Land Records API
+SYN-MH-SYN-01-004-004,Active,ROR-SYN-00064,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00064,2026-01-11,Synthetic Land Records API
+SYN-MH-SYN-01-004-005,Mutation Pending,ROR-SYN-00065,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00065,2026-02-12,Synthetic Land Records API
+SYN-MH-SYN-01-004-006,Active,ROR-SYN-00066,commercial|standard_plot|road_access,NOC Clear,NOC-SYN-00066,2026-03-13,Synthetic Land Records API
+SYN-MH-SYN-01-004-007,Active,ROR-SYN-00067,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00067,2026-04-14,Synthetic Land Records API
+SYN-MH-SYN-01-004-008,Under Verification,ROR-SYN-00068,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00068,2026-05-15,Synthetic Land Records API
+SYN-MH-SYN-01-004-009,Active,ROR-SYN-00069,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00069,2026-06-16,Synthetic Land Records API
+SYN-MH-SYN-01-004-010,Active,ROR-SYN-00070,commercial|corner_plot|local_access,NOC Pending,NOC-SYN-00070,2026-07-17,Synthetic Land Records API
+SYN-MH-SYN-01-004-011,Active,ROR-SYN-00071,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00071,2026-08-18,Synthetic Land Records API
+SYN-MH-SYN-01-004-012,Active,ROR-SYN-00072,residential|standard_plot|road_access,NOC Clear,NOC-SYN-00072,2026-01-19,Synthetic Land Records API
+SYN-MH-SYN-01-004-013,Active,ROR-SYN-00073,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00073,2026-02-20,Synthetic Land Records API
+SYN-MH-SYN-01-004-014,Active,ROR-SYN-00074,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00074,2026-03-21,Synthetic Land Records API
+SYN-MH-SYN-01-004-015,Active,ROR-SYN-00075,mixed_use|standard_plot|local_access,NOC Required,NOC-SYN-00075,2026-04-22,Synthetic Land Records API
+SYN-MH-SYN-01-004-016,Active,ROR-SYN-00076,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00076,2026-05-23,Synthetic Land Records API
+SYN-MH-SYN-01-004-017,Active,ROR-SYN-00077,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00077,2026-06-24,Synthetic Land Records API
+SYN-MH-SYN-01-004-018,Mutation Pending,ROR-SYN-00078,commercial|standard_plot|road_access,NOC Clear,NOC-SYN-00078,2026-07-25,Synthetic Land Records API
+SYN-MH-SYN-01-004-019,Active,ROR-SYN-00079,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00079,2026-08-26,Synthetic Land Records API
+SYN-MH-SYN-01-004-020,Active,ROR-SYN-00080,residential|corner_plot|local_access,NOC Pending,NOC-SYN-00080,2026-01-27,Synthetic Land Records API
+SYN-KA-SYN-01-005-001,Active,ROR-SYN-00081,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00081,2026-02-01,Synthetic Land Records API
+SYN-KA-SYN-01-005-002,Active,ROR-SYN-00082,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00082,2026-03-02,Synthetic Land Records API
+SYN-KA-SYN-01-005-003,Active,ROR-SYN-00083,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00083,2026-04-03,Synthetic Land Records API
+SYN-KA-SYN-01-005-004,Active,ROR-SYN-00084,residential|standard_plot|road_access,NOC Clear,NOC-SYN-00084,2026-05-04,Synthetic Land Records API
+SYN-KA-SYN-01-005-005,Under Verification,ROR-SYN-00085,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00085,2026-06-05,Synthetic Land Records API
+SYN-KA-SYN-01-005-006,Active,ROR-SYN-00086,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00086,2026-07-06,Synthetic Land Records API
+SYN-KA-SYN-01-005-007,Active,ROR-SYN-00087,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00087,2026-08-07,Synthetic Land Records API
+SYN-KA-SYN-01-005-008,Active,ROR-SYN-00088,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00088,2026-01-08,Synthetic Land Records API
+SYN-KA-SYN-01-005-009,Active,ROR-SYN-00089,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00089,2026-02-09,Synthetic Land Records API
+SYN-KA-SYN-01-005-010,Active,ROR-SYN-00090,commercial|corner_plot|road_access,NOC Required,NOC-SYN-00090,2026-03-10,Synthetic Land Records API
+SYN-KA-SYN-01-005-011,Mutation Pending,ROR-SYN-00091,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00091,2026-04-11,Synthetic Land Records API
+SYN-KA-SYN-01-005-012,Active,ROR-SYN-00092,residential|standard_plot|local_access,NOC Clear,NOC-SYN-00092,2026-05-12,Synthetic Land Records API
+SYN-KA-SYN-01-005-013,Active,ROR-SYN-00093,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00093,2026-06-13,Synthetic Land Records API
+SYN-KA-SYN-01-005-014,Active,ROR-SYN-00094,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00094,2026-07-14,Synthetic Land Records API
+SYN-KA-SYN-01-005-015,Active,ROR-SYN-00095,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00095,2026-08-15,Synthetic Land Records API
+SYN-KA-SYN-01-005-016,Active,ROR-SYN-00096,residential|standard_plot|road_access,NOC Clear,NOC-SYN-00096,2026-01-16,Synthetic Land Records API
+SYN-KA-SYN-01-005-017,Active,ROR-SYN-00097,agricultural|standard_plot|local_access,NOC Clear,NOC-SYN-00097,2026-02-17,Synthetic Land Records API
+SYN-KA-SYN-01-005-018,Active,ROR-SYN-00098,commercial|standard_plot|local_access,NOC Clear,NOC-SYN-00098,2026-03-18,Synthetic Land Records API
+SYN-KA-SYN-01-005-019,Active,ROR-SYN-00099,mixed_use|standard_plot|local_access,NOC Clear,NOC-SYN-00099,2026-04-19,Synthetic Land Records API
+SYN-KA-SYN-01-005-020,Active,ROR-SYN-00100,residential|corner_plot|local_access,NOC Pending,NOC-SYN-00100,2026-05-20,Synthetic Land Records API

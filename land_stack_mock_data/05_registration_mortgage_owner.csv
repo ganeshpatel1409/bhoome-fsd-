@@ -1,0 +1,101 @@
+ulpin,registration_status,registration_reference,registration_date,mortgage_status,mortgage_reference,owner_reference,owner_display_name,owner_data_notice,data_source
+SYN-MP-SYN-01-001-001,Registered,REG-SYN-000001,2021-02-02,No Mortgage Recorded,,OWN-SYN-00001,Synthetic Owner 001,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-002,Registered,REG-SYN-000002,2022-03-03,No Mortgage Recorded,,OWN-SYN-00002,Synthetic Owner 002,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-003,Registered,REG-SYN-000003,2023-04-04,No Mortgage Recorded,,OWN-SYN-00003,Synthetic Owner 003,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-004,Registered,REG-SYN-000004,2024-05-05,No Mortgage Recorded,,OWN-SYN-00004,Synthetic Owner 004,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-005,Registered,REG-SYN-000005,2025-06-06,No Mortgage Recorded,,OWN-SYN-00005,Synthetic Owner 005,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-006,Registered,REG-SYN-000006,2020-07-07,No Mortgage Recorded,,OWN-SYN-00006,Synthetic Owner 006,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-007,Registered,REG-SYN-000007,2021-08-08,No Mortgage Recorded,,OWN-SYN-00007,Synthetic Owner 007,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-008,Registered,REG-SYN-000008,2022-01-09,Active Mortgage,MOR-SYN-00008,OWN-SYN-00008,Synthetic Owner 008,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-009,Pending Update,REG-SYN-000009,2023-02-10,No Mortgage Recorded,,OWN-SYN-00009,Synthetic Owner 009,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-010,Registered,REG-SYN-000010,2024-03-11,No Mortgage Recorded,,OWN-SYN-00010,Synthetic Owner 010,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-011,Registered,REG-SYN-000011,2025-04-12,No Mortgage Recorded,,OWN-SYN-00011,Synthetic Owner 011,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-012,Registered,REG-SYN-000012,2020-05-13,No Mortgage Recorded,,OWN-SYN-00012,Synthetic Owner 012,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-013,Registered,REG-SYN-000013,2021-06-14,No Mortgage Recorded,,OWN-SYN-00013,Synthetic Owner 013,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-014,Under Review,REG-SYN-000014,2022-07-15,No Mortgage Recorded,,OWN-SYN-00014,Synthetic Owner 014,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-015,Registered,REG-SYN-000015,2023-08-16,No Mortgage Recorded,,OWN-SYN-00015,Synthetic Owner 015,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-016,Registered,REG-SYN-000016,2024-01-17,Active Mortgage,MOR-SYN-00016,OWN-SYN-00016,Synthetic Owner 016,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-017,Registered,REG-SYN-000017,2025-02-18,No Mortgage Recorded,,OWN-SYN-00017,Synthetic Owner 017,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-018,Pending Update,REG-SYN-000018,2020-03-19,No Mortgage Recorded,,OWN-SYN-00018,Synthetic Owner 018,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-019,Registered,REG-SYN-000019,2021-04-20,Mortgage Released,MOR-SYN-00019,OWN-SYN-00019,Synthetic Owner 019,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-001-020,Registered,REG-SYN-000020,2022-05-21,No Mortgage Recorded,,OWN-SYN-00020,Synthetic Owner 020,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-001,Registered,REG-SYN-000021,2023-06-22,No Mortgage Recorded,,OWN-SYN-00021,Synthetic Owner 021,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-002,Registered,REG-SYN-000022,2024-07-23,No Mortgage Recorded,,OWN-SYN-00022,Synthetic Owner 022,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-003,Registered,REG-SYN-000023,2025-08-24,No Mortgage Recorded,,OWN-SYN-00023,Synthetic Owner 023,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-004,Registered,REG-SYN-000024,2020-01-25,Active Mortgage,MOR-SYN-00024,OWN-SYN-00024,Synthetic Owner 024,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-005,Registered,REG-SYN-000025,2021-02-26,No Mortgage Recorded,,OWN-SYN-00025,Synthetic Owner 025,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-006,Registered,REG-SYN-000026,2022-03-27,No Mortgage Recorded,,OWN-SYN-00026,Synthetic Owner 026,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-007,Pending Update,REG-SYN-000027,2023-04-01,No Mortgage Recorded,,OWN-SYN-00027,Synthetic Owner 027,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-008,Under Review,REG-SYN-000028,2024-05-02,No Mortgage Recorded,,OWN-SYN-00028,Synthetic Owner 028,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-009,Registered,REG-SYN-000029,2025-06-03,No Mortgage Recorded,,OWN-SYN-00029,Synthetic Owner 029,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-010,Registered,REG-SYN-000030,2020-07-04,No Mortgage Recorded,,OWN-SYN-00030,Synthetic Owner 030,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-011,Registered,REG-SYN-000031,2021-08-05,No Mortgage Recorded,,OWN-SYN-00031,Synthetic Owner 031,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-012,Registered,REG-SYN-000032,2022-01-06,Active Mortgage,MOR-SYN-00032,OWN-SYN-00032,Synthetic Owner 032,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-013,Registered,REG-SYN-000033,2023-02-07,No Mortgage Recorded,,OWN-SYN-00033,Synthetic Owner 033,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-014,Registered,REG-SYN-000034,2024-03-08,No Mortgage Recorded,,OWN-SYN-00034,Synthetic Owner 034,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-015,Registered,REG-SYN-000035,2025-04-09,No Mortgage Recorded,,OWN-SYN-00035,Synthetic Owner 035,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-016,Pending Update,REG-SYN-000036,2020-05-10,No Mortgage Recorded,,OWN-SYN-00036,Synthetic Owner 036,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-017,Registered,REG-SYN-000037,2021-06-11,No Mortgage Recorded,,OWN-SYN-00037,Synthetic Owner 037,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-018,Registered,REG-SYN-000038,2022-07-12,Mortgage Released,MOR-SYN-00038,OWN-SYN-00038,Synthetic Owner 038,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-019,Registered,REG-SYN-000039,2023-08-13,No Mortgage Recorded,,OWN-SYN-00039,Synthetic Owner 039,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MP-SYN-01-002-020,Registered,REG-SYN-000040,2024-01-14,Active Mortgage,MOR-SYN-00040,OWN-SYN-00040,Synthetic Owner 040,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-001,Registered,REG-SYN-000041,2025-02-15,No Mortgage Recorded,,OWN-SYN-00041,Synthetic Owner 041,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-002,Under Review,REG-SYN-000042,2020-03-16,No Mortgage Recorded,,OWN-SYN-00042,Synthetic Owner 042,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-003,Registered,REG-SYN-000043,2021-04-17,No Mortgage Recorded,,OWN-SYN-00043,Synthetic Owner 043,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-004,Registered,REG-SYN-000044,2022-05-18,No Mortgage Recorded,,OWN-SYN-00044,Synthetic Owner 044,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-005,Pending Update,REG-SYN-000045,2023-06-19,No Mortgage Recorded,,OWN-SYN-00045,Synthetic Owner 045,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-006,Registered,REG-SYN-000046,2024-07-20,No Mortgage Recorded,,OWN-SYN-00046,Synthetic Owner 046,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-007,Registered,REG-SYN-000047,2025-08-21,No Mortgage Recorded,,OWN-SYN-00047,Synthetic Owner 047,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-008,Registered,REG-SYN-000048,2020-01-22,Active Mortgage,MOR-SYN-00048,OWN-SYN-00048,Synthetic Owner 048,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-009,Registered,REG-SYN-000049,2021-02-23,No Mortgage Recorded,,OWN-SYN-00049,Synthetic Owner 049,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-010,Registered,REG-SYN-000050,2022-03-24,No Mortgage Recorded,,OWN-SYN-00050,Synthetic Owner 050,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-011,Registered,REG-SYN-000051,2023-04-25,No Mortgage Recorded,,OWN-SYN-00051,Synthetic Owner 051,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-012,Registered,REG-SYN-000052,2024-05-26,No Mortgage Recorded,,OWN-SYN-00052,Synthetic Owner 052,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-013,Registered,REG-SYN-000053,2025-06-27,No Mortgage Recorded,,OWN-SYN-00053,Synthetic Owner 053,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-014,Pending Update,REG-SYN-000054,2020-07-01,No Mortgage Recorded,,OWN-SYN-00054,Synthetic Owner 054,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-015,Registered,REG-SYN-000055,2021-08-02,No Mortgage Recorded,,OWN-SYN-00055,Synthetic Owner 055,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-016,Under Review,REG-SYN-000056,2022-01-03,Active Mortgage,MOR-SYN-00056,OWN-SYN-00056,Synthetic Owner 056,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-017,Registered,REG-SYN-000057,2023-02-04,Mortgage Released,MOR-SYN-00057,OWN-SYN-00057,Synthetic Owner 057,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-018,Registered,REG-SYN-000058,2024-03-05,No Mortgage Recorded,,OWN-SYN-00058,Synthetic Owner 058,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-019,Registered,REG-SYN-000059,2025-04-06,No Mortgage Recorded,,OWN-SYN-00059,Synthetic Owner 059,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-RJ-SYN-01-003-020,Registered,REG-SYN-000060,2020-05-07,No Mortgage Recorded,,OWN-SYN-00060,Synthetic Owner 060,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-001,Registered,REG-SYN-000061,2021-06-08,No Mortgage Recorded,,OWN-SYN-00061,Synthetic Owner 061,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-002,Registered,REG-SYN-000062,2022-07-09,No Mortgage Recorded,,OWN-SYN-00062,Synthetic Owner 062,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-003,Pending Update,REG-SYN-000063,2023-08-10,No Mortgage Recorded,,OWN-SYN-00063,Synthetic Owner 063,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-004,Registered,REG-SYN-000064,2024-01-11,Active Mortgage,MOR-SYN-00064,OWN-SYN-00064,Synthetic Owner 064,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-005,Registered,REG-SYN-000065,2025-02-12,No Mortgage Recorded,,OWN-SYN-00065,Synthetic Owner 065,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-006,Registered,REG-SYN-000066,2020-03-13,No Mortgage Recorded,,OWN-SYN-00066,Synthetic Owner 066,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-007,Registered,REG-SYN-000067,2021-04-14,No Mortgage Recorded,,OWN-SYN-00067,Synthetic Owner 067,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-008,Registered,REG-SYN-000068,2022-05-15,No Mortgage Recorded,,OWN-SYN-00068,Synthetic Owner 068,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-009,Registered,REG-SYN-000069,2023-06-16,No Mortgage Recorded,,OWN-SYN-00069,Synthetic Owner 069,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-010,Under Review,REG-SYN-000070,2024-07-17,No Mortgage Recorded,,OWN-SYN-00070,Synthetic Owner 070,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-011,Registered,REG-SYN-000071,2025-08-18,No Mortgage Recorded,,OWN-SYN-00071,Synthetic Owner 071,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-012,Pending Update,REG-SYN-000072,2020-01-19,Active Mortgage,MOR-SYN-00072,OWN-SYN-00072,Synthetic Owner 072,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-013,Registered,REG-SYN-000073,2021-02-20,No Mortgage Recorded,,OWN-SYN-00073,Synthetic Owner 073,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-014,Registered,REG-SYN-000074,2022-03-21,No Mortgage Recorded,,OWN-SYN-00074,Synthetic Owner 074,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-015,Registered,REG-SYN-000075,2023-04-22,No Mortgage Recorded,,OWN-SYN-00075,Synthetic Owner 075,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-016,Registered,REG-SYN-000076,2024-05-23,Mortgage Released,MOR-SYN-00076,OWN-SYN-00076,Synthetic Owner 076,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-017,Registered,REG-SYN-000077,2025-06-24,No Mortgage Recorded,,OWN-SYN-00077,Synthetic Owner 077,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-018,Registered,REG-SYN-000078,2020-07-25,No Mortgage Recorded,,OWN-SYN-00078,Synthetic Owner 078,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-019,Registered,REG-SYN-000079,2021-08-26,No Mortgage Recorded,,OWN-SYN-00079,Synthetic Owner 079,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-MH-SYN-01-004-020,Registered,REG-SYN-000080,2022-01-27,Active Mortgage,MOR-SYN-00080,OWN-SYN-00080,Synthetic Owner 080,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-001,Pending Update,REG-SYN-000081,2023-02-01,No Mortgage Recorded,,OWN-SYN-00081,Synthetic Owner 081,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-002,Registered,REG-SYN-000082,2024-03-02,No Mortgage Recorded,,OWN-SYN-00082,Synthetic Owner 082,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-003,Registered,REG-SYN-000083,2025-04-03,No Mortgage Recorded,,OWN-SYN-00083,Synthetic Owner 083,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-004,Under Review,REG-SYN-000084,2020-05-04,No Mortgage Recorded,,OWN-SYN-00084,Synthetic Owner 084,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-005,Registered,REG-SYN-000085,2021-06-05,No Mortgage Recorded,,OWN-SYN-00085,Synthetic Owner 085,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-006,Registered,REG-SYN-000086,2022-07-06,No Mortgage Recorded,,OWN-SYN-00086,Synthetic Owner 086,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-007,Registered,REG-SYN-000087,2023-08-07,No Mortgage Recorded,,OWN-SYN-00087,Synthetic Owner 087,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-008,Registered,REG-SYN-000088,2024-01-08,Active Mortgage,MOR-SYN-00088,OWN-SYN-00088,Synthetic Owner 088,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-009,Registered,REG-SYN-000089,2025-02-09,No Mortgage Recorded,,OWN-SYN-00089,Synthetic Owner 089,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-010,Pending Update,REG-SYN-000090,2020-03-10,No Mortgage Recorded,,OWN-SYN-00090,Synthetic Owner 090,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-011,Registered,REG-SYN-000091,2021-04-11,No Mortgage Recorded,,OWN-SYN-00091,Synthetic Owner 091,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-012,Registered,REG-SYN-000092,2022-05-12,No Mortgage Recorded,,OWN-SYN-00092,Synthetic Owner 092,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-013,Registered,REG-SYN-000093,2023-06-13,No Mortgage Recorded,,OWN-SYN-00093,Synthetic Owner 093,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-014,Registered,REG-SYN-000094,2024-07-14,No Mortgage Recorded,,OWN-SYN-00094,Synthetic Owner 094,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-015,Registered,REG-SYN-000095,2025-08-15,Mortgage Released,MOR-SYN-00095,OWN-SYN-00095,Synthetic Owner 095,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-016,Registered,REG-SYN-000096,2020-01-16,Active Mortgage,MOR-SYN-00096,OWN-SYN-00096,Synthetic Owner 096,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-017,Registered,REG-SYN-000097,2021-02-17,No Mortgage Recorded,,OWN-SYN-00097,Synthetic Owner 097,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-018,Under Review,REG-SYN-000098,2022-03-18,No Mortgage Recorded,,OWN-SYN-00098,Synthetic Owner 098,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-019,Pending Update,REG-SYN-000099,2023-04-19,No Mortgage Recorded,,OWN-SYN-00099,Synthetic Owner 099,Fictional prototype record — not a real person,Synthetic Registration API
+SYN-KA-SYN-01-005-020,Registered,REG-SYN-000100,2024-05-20,No Mortgage Recorded,,OWN-SYN-00100,Synthetic Owner 100,Fictional prototype record — not a real person,Synthetic Registration API

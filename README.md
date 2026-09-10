@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # 🏛️ BhooME (भूमि)
 ### Next-Generation Unified Cadastral & Land Governance Infrastructure
@@ -24,7 +24,8 @@
 [Data Model](#-6-dimensional-land-stack-matrix) •
 [Quick Start](#-quick-start-guide) •
 [Access Credentials](#-role-based-access-credentials) •
-[API Reference](#-api-endpoints)
+[API Reference](#-api-endpoints) •
+[Team](#-project-team)
 
 <br/>
 
@@ -353,6 +354,43 @@ Bhoome/
 - [ ] **Blockchain Notarization**: Append-only cryptographic anchoring of finalized property deeds using smart contracts.
 - [ ] **AI Cadastral Boundary Validation**: Computer vision algorithms cross-referencing satellite imagery and drone ortho-mosaics against cadastral survey records.
 - [ ] **Dispute Risk Scoring**: Automated risk flags identifying parcels subject to active civil litigation or overlapping claims.
+
+---
+
+## 👥 Project Team
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/ganeshpatel1409">
+        <img src="https://github.com/ganeshpatel1409.png" width="90px;" alt="Ganesh Patel" style="border-radius:50%;"/><br />
+        <sub><b>Ganesh Patel</b></sub>
+      </a>
+      <br />
+      <a href="https://github.com/ganeshpatel1409">@ganeshpatel1409</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/manas-3321">
+        <img src="https://github.com/manas-3321.png" width="90px;" alt="Manas Kumar" style="border-radius:50%;"/><br />
+        <sub><b>Manas Kumar</b></sub>
+      </a>
+      <br />
+      <a href="https://github.com/manas-3321">@manas-3321</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/organic-gaurav">
+        <img src="https://github.com/organic-gaurav.png" width="90px;" alt="Gaurav Bhatt" style="border-radius:50%;"/><br />
+        <sub><b>Gaurav Bhatt</b></sub>
+      </a>
+      <br />
+      <a href="https://github.com/organic-gaurav">@organic-gaurav</a>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ---
 

@@ -1,65 +1,367 @@
-# Bhoome (SIH26014 Prototype)
+﻿<div align="center">
 
-> "Synthetic hackathon demo data. Not a legal land record."
+# 🏛️ BhooME (भूमि)
+### Next-Generation Unified Cadastral & Land Governance Infrastructure
 
-Bhoome is a secure, parcel-centric land-governance platform prototype that demonstrates how fragmented land-related information can be unified around one parcel identity (the ULPIN).
+**Empowering parcel-centric land administration, spatial integrity, cross-departmental interoperability, and transparent citizen services powered by the Unified Land Parcel Identification Number (ULPIN).**
 
-## Overview
+<br/>
 
-A citizen or authorized government officer can find a land parcel by ULPIN, view permitted record details and GIS context, securely process demo workflows, and see a complete audit trail. 
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![React](https://img.shields.io/badge/React-18.2+-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.2+-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![PostGIS](https://img.shields.io/badge/PostGIS-16--3.4-336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgis.net/)
+[![GeoServer](https://img.shields.io/badge/GeoServer-2.25+-3776AB.svg?style=for-the-badge&logo=geoserver&logoColor=white)](https://geoserver.org/)
+[![OpenLayers](https://img.shields.io/badge/OpenLayers-9.1+-1F6B75.svg?style=for-the-badge&logo=openlayers&logoColor=white)](https://openlayers.org/)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3.4+-38B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-## Real Government Integration Roadmap
-*Note: This platform currently operates strictly on synthetic data for demonstration purposes.*
-In a production deployment, this system would not use its internal models for real citizen identities or core property records. Instead, it would integrate with authorized state and national APIs (e.g., Aadhaar for identity verification, existing state land record databases via secure API gateways, and payment gateways for taxes/fees). Real deployments require rigorous security audits, localized compliance with land laws, and secure network environments.
+<br/>
 
-## Tech Stack
-- Frontend: React, TypeScript, Vite, Tailwind CSS, TanStack Query, OpenLayers
-- Backend: Python 3.12, FastAPI, SQLAlchemy 2, Pydantic
-- Database: PostgreSQL 16 + PostGIS
-- GIS: GeoServer
+[Key Highlights](#-key-capabilities) •
+[Visual Tour](#-visual-platform-tour) •
+[System Architecture](#-system-architecture) •
+[Data Model](#-6-dimensional-land-stack-matrix) •
+[Quick Start](#-quick-start-guide) •
+[Access Credentials](#-role-based-access-credentials) •
+[API Reference](#-api-endpoints)
 
-## Getting Started
+<br/>
 
-1. Clone or open the repository.
-2. Ensure you have Docker and Docker Compose installed.
-3. Start the application:
-   ```bash
-   docker-compose up --build -d
-   ```
-4. Check that containers are healthy.
-5. Initialize the database and import synthetic data:
-   ```bash
-   docker-compose exec backend python -m app.cli import-data /data/landstack_synthetic_records_100.json /data/landstack_synthetic_parcels_100.geojson
-   ```
+<img src="docs/images/landing-portal.png" alt="BhooME Platform Gateway" width="100%" style="border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.12);" />
 
-## Services
-- **Frontend App**: `http://localhost:5173`
-- **Backend API Docs**: `http://localhost:8000/docs`
-- **GeoServer**: `http://localhost:8080/geoserver`
+</div>
 
-## Demo Accounts
+---
 
-All accounts use the password: `password123`
+## 🌟 Executive Overview
 
-### Citizens
-- `CITIZEN_DEMO_0001` (owns ULPIN: PP-NVN-SRY-000001)
-- `CITIZEN_DEMO_0002`
+Land administration historically suffers from siloed databases across fragmented departments: **Revenue & Land Records (RoR)**, **Survey & Settlement**, **Sub-Registrar (Deeds & Mortgages)**, **Town Planning & Urban Local Bodies (ULBs)**, and **Municipal Taxation**. Discrepancies between textual records and physical ground realities lead to rampant title disputes, unrecorded encumbrances, fraudulent conveyances, and slow citizen services.
 
-### Officials
-- `OFFICER_DEMO_01` (Role: Revenue Officer)
-- `OFFICER_DEMO_02` (Role: Registrar)
-- `OFFICER_DEMO_03` (Role: Municipality Officer)
-- `SURVEYOR_DEMO_01` (Role: Surveyor)
-- `ADMIN_DEMO_01` (Role: System Admin)
+**BhooME** revolutionizes this landscape by implementing an **interoperable, spatial-first digital land infrastructure**. Centered around the **Unique Land Parcel Identification Number (ULPIN)**—the geospatial digital identity for every plot of land—BhooME synthesizes geospatial boundaries with multi-departmental administrative records into a **Single Source of Truth**.
 
-## Demo Script for Judges (3-5 mins)
-1. **Citizen Portal Login**: Log in as `CITIZEN_DEMO_0001`.
-2. **View Dashboard**: Show that the citizen can only see their single parcel.
-3. **Parcel Detail & Map**: Click into the parcel. Highlight the map centering on the parcel polygon, and the status cards showing Taxes Paid, RoR status, etc.
-4. **Correction Request**: Submit a correction request via the citizen portal. Show the generated audit event.
-5. **Officer Review**: Log out, then log in as `OFFICER_DEMO_01`. Navigate to the Review Queue.
-6. **Action & Audit**: Show the pending request. Approve it. Show that the audit log updates to reflect this change securely. Note the immutable nature of the audit log.
-7. **Security Feature**: Attempt to access a parcel directly by ID that doesn't belong to the citizen or falls outside the officer's jurisdiction. Demonstrate the 403 Forbidden page.
+### 💡 Core Pillars
 
-## Troubleshooting
-- If GeoServer fails to map the layer automatically, you can manually publish it by logging into `http://localhost:8080/geoserver` (admin/geoserver), creating a workspace `bhoome`, adding the PostGIS datastore (`db` host, `bhoome_db`), and publishing the `parcels` table. The frontend has a fallback to render GeoJSON if WMS is unconfigured.
+- **Unified Parcel Registry (ULPIN)**: 14-character alphanumeric geocoded identifier anchoring deeds, rights, spatial polygons, encumbrances, and tax assessments.
+- **Topological GIS Precision**: Sub-meter spatial boundary mapping with PostGIS & OpenLayers, preventing overlap disputes and unauthorized parcel alterations.
+- **Granular Role-Based Governance**: Strict segregation of duties across Citizens, Revenue Officers, Registrars, Municipal Authorities, Surveyors, and System Administrators.
+- **Immutable Auditability**: Complete forensic trace of every mutation, boundary update, status verification, and approval workflow.
+
+---
+
+## 📸 Visual Platform Tour
+
+### 1. 🌐 Public & Officer Portal Gateway
+The unified entry point providing dedicated access channels for both citizens seeking transparent land data and government authorities executing statutory workflows.
+
+<p align="center">
+  <img src="docs/images/landing-portal.png" alt="BhooME Public & Officer Gateway" width="95%" style="border-radius: 10px; border: 1px solid #e1e4e8;" />
+</p>
+
+---
+
+### 2. 🗺️ Universal GIS Cadastral Land Portal
+The interactive master spatial interface rendering vectorized parcel polygons, administrative boundary layers, road network overlays, and real-time parcel inspection sidebars with live departmental status indicators.
+
+<p align="center">
+  <img src="docs/images/universal-gis-map.png" alt="Universal GIS Land Portal" width="95%" style="border-radius: 10px; border: 1px solid #e1e4e8;" />
+</p>
+
+* **Spatial Capabilities**: Vector tile rendering, boundary centroid pinpoints, real-time KPI metrics (Mapped Land Area, Verified Records, Active Wards), and single-click profile drill-down.
+* **Instant Inspector**: Displays Survey/Plot Number, Zoning Classification, Ownership Reference, RoR Status, Deed Registration, Encumbrance, and Tax Clearance.
+
+---
+
+### 3. 👤 Citizen Land Portfolio & Self-Service Portal
+A transparent dashboard enabling property owners to monitor their registered properties, track pending service applications, and verify official compliance badges.
+
+<p align="center">
+  <img src="docs/images/citizen-dashboard.png" alt="Citizen Dashboard" width="95%" style="border-radius: 10px; border: 1px solid #e1e4e8;" />
+</p>
+
+* **Citizen Empowerment**: Direct view of linked ULPINs, administrative ward mapping, verification badges, and fast-track submission of data correction applications.
+
+---
+
+### 4. 🛡️ Departmental Officer Jurisdiction Console
+A tailored operational view scoped strictly to the assigned officer's administrative jurisdiction (e.g., Revenue Ward), ensuring localized governance and data privacy.
+
+<p align="center">
+  <img src="docs/images/officer-jurisdiction.png" alt="Officer Jurisdiction Dashboard" width="95%" style="border-radius: 10px; border: 1px solid #e1e4e8;" />
+</p>
+
+* **Jurisdiction Scoping**: Filters parcel records, ownership assignments, and verification pipelines directly by administrative codes (`PP/NVN/SRY/AAROHAN`).
+
+---
+
+### 5. 📋 Role-Based Discrepancy & Review Queue
+The centralized operational engine for cross-verifying title data, resolving spatial/textual inconsistencies, and executing dual-officer signoffs.
+
+<p align="center">
+  <img src="docs/images/officer-review-queue.png" alt="Officer Review Queue" width="95%" style="border-radius: 10px; border: 1px solid #e1e4e8;" />
+</p>
+
+* **Workflow Governance**: Manages data-correction requests, discrepancy flags, application lifecycle states (`Submitted`, `Under Review`, `Approved`, `Rejected`), and automated audit logging.
+
+---
+
+## ⚡ Key Capabilities
+
+| Capability | Technical Realization | Benefit |
+|---|---|---|
+| **ULPIN Identity Key** | 14-digit hierarchical geocoded identifier | Eliminates ambiguity; ties deeds, survey, taxes, and rights to one spatial unit. |
+| **Spatial Boundary Engine** | PostGIS `MULTIPOLYGON` geometries with OpenLayers WMS/GeoJSON rendering | Prevents boundary encroachment, overlaps, and unauthorized subdivision. |
+| **Cross-Department Interoperability** | 6-tier relational Land Stack domain architecture | Dismantles data silos between Revenue, Registration, Municipal, and Survey departments. |
+| **Zero-Trust Role Enforcement** | FastAPI OAuth2 JWT + fine-grained RBAC middleware | Protects citizen privacy and restricts modification rights strictly to authorized officials. |
+| **Transparent Audit Trails** | Append-only event logs with record integrity tokens | Provides non-repudiation and forensic accountability for judicial and administrative inquiry. |
+
+---
+
+## 🏗️ System Architecture
+
+```
+                                  +-------------------------------------------------------+
+                                  |                     BhooME CLIENT                     |
+                                  |         (React 18 + Vite + TypeScript + Tailwind)     |
+                                  +---------------------------+---------------------------+
+                                                              |
+                                                    HTTPS / REST / WMS
+                                                              |
+                                  +---------------------------v---------------------------+
+                                  |                   API GATEWAY & CORE                  |
+                                  |                 (FastAPI + Python 3.12)               |
+                                  +---------------------------+---------------------------+
+                                                              |
+                          +-----------------------------------+-----------------------------------+
+                          |                                   |                                   |
+              +-----------v-----------+           +-----------v-----------+           +-----------v-----------+
+              |     AUTH & RBAC       |           |   PARCEL WORKFLOWS    |           |   SPATIAL DISPATCH    |
+              | (JWT, Bcrypt, Scopes) |           | (Mutations, Auditing) |           |  (OpenLayers Adapter) |
+              +-----------+-----------+           +-----------+-----------+           +-----------+-----------+
+                          |                                   |                                   |
+                          +-----------------+                 |                 +-----------------+
+                                            |                 |                 |
+                                  +---------v-----------------v-----------------v---------+
+                                  |                     STORAGE LAYER                     |
+                                  +---------------------------+---------------------------+
+                                                              |
+                                     +------------------------+------------------------+
+                                     |                                                 |
+                         +-----------v-----------+                         +-----------v-----------+
+                         |  PostgreSQL 16 Engine |                         |   GeoServer WMS / WFS |
+                         |   with PostGIS Ext.   |                         |  (Spatial Layer Pub)  |
+                         +-----------------------+                         +-----------------------+
+```
+
+---
+
+## 📊 6-Dimensional Land Stack Matrix
+
+BhooME breaks down the traditional land records lifecycle into **6 normalized, interoperable dimensions**:
+
+```
+ 1. Location Hierarchy     ->  Administrative tree (State > District > Tehsil > Village/Ward)
+ 2. Cadastral Geometry     ->  Spatial boundaries, survey area (sq m), WKT/GeoJSON multipolygons
+ 3. Land Use & Permissions ->  Zoning regulations (Residential, Commercial, Industrial, Agricultural)
+ 4. Record of Rights (RoR) ->  Title ownership, Khata/Khasra records, government encumbrance tags & NOCs
+ 5. Registration & Deeds   ->  Sub-Registrar deed references, active bank mortgages, conveyance history
+ 6. Taxes & Revenue        ->  Municipal property tax assessments, outstanding arrears, tax NOCs
+```
+
+---
+
+## 💻 Tech Stack
+
+### Frontend
+- **Framework**: [React 18](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+- **Mapping & GIS**: [OpenLayers 9](https://openlayers.org/)
+- **Styling**: [Tailwind CSS 3.4](https://tailwindcss.com/)
+- **State & Server Cache**: [TanStack Query v5](https://tanstack.com/query)
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+### Backend & Spatial Engine
+- **Web Framework**: [FastAPI](https://fastapi.tiangolo.com/) (Asynchronous Python 3.12)
+- **ORM & Database**: [SQLAlchemy 2.0 (Async)](https://www.sqlalchemy.org/) + [Alembic](https://alembic.sqlalchemy.org/)
+- **Database Engine**: [PostgreSQL 16](https://www.postgresql.org/) with [PostGIS 3.4](https://postgis.net/)
+- **GIS Map Server**: [GeoServer 2.25.1](https://geoserver.org/)
+- **Spatial Utilities**: [Shapely](https://shapely.readthedocs.io/), [GeoJSON](https://pypi.org/project/geojson/)
+- **Authentication**: JWT (JSON Web Tokens) with Passlib & Bcrypt
+
+### Infrastructure & Tooling
+- **Containerization**: Docker & Docker Compose
+- **Reverse Proxy / CORS**: Configured for seamless inter-container communication
+
+---
+
+## 🚀 Quick Start Guide
+
+### Prerequisites
+- [Docker](https://www.docker.com/) (Engine 24.0+)
+- [Docker Compose](https://docs.docker.com/compose/) (v2.0+)
+- [Git](https://git-scm.com/)
+
+---
+
+### Step 1: Clone the Repository
+```bash
+git clone https://github.com/ganeshpatel1409/Bhoome.git
+cd Bhoome
+```
+
+### Step 2: Configure Environment Variables
+Copy the example environment configuration:
+```bash
+cp .env.example .env
+```
+*(Default values in `.env.example` are pre-configured for instant local deployment).*
+
+### Step 3: Launch Containers
+Start the multi-tier container ecosystem:
+```bash
+docker-compose up --build -d
+```
+
+### Step 4: Ingest Cadastral Data & Seed Database
+Once the database container is healthy, populate the PostGIS tables with cadastral parcel boundaries and departmental records:
+```bash
+docker-compose exec backend python -m app.cli import-data /data/landstack_synthetic_records_100.json /data/landstack_synthetic_parcels_100.geojson
+```
+
+---
+
+## 🌐 Deployed Service Endpoints
+
+| Service | URL | Purpose |
+|---|---|---|
+| **Web Application** | `http://localhost:5173` | Unified Citizen & Officer Portal UI |
+| **FastAPI Interactive Docs** | `http://localhost:8000/docs` | Swagger / OpenAPI REST Specification |
+| **FastAPI Alternative Docs** | `http://localhost:8000/redoc` | ReDoc API Reference |
+| **GeoServer Admin Console** | `http://localhost:8080/geoserver` | OGC Spatial Data Management |
+
+---
+
+## 🔐 Role-Based Access Credentials
+
+All pre-seeded test accounts use the standard password: **`password123`**
+
+| Identity | Role | Assigned Jurisdiction | Primary Platform Privileges |
+|---|---|---|---|
+| `CITIZEN_DEMO_0001` | **Citizen** | Personal Portfolio | View owned parcel (`PP-NVN-SRY-000001`), submit correction requests |
+| `CITIZEN_DEMO_0002` | **Citizen** | Personal Portfolio | View linked parcel portfolio and submitted applications |
+| `OFFICER_DEMO_01` | **Revenue Officer** | `PP/NVN/SRY/AAROHAN` | Inspect 25 jurisdiction parcels, review mutation & RoR corrections |
+| `OFFICER_DEMO_02` | **Registrar** | `PP/NVN/SRY/AAROHAN` | Deed registration checks, mortgage verification, encumbrance sign-off |
+| `OFFICER_DEMO_03` | **Municipality Officer** | `PP/NVN/SRY/AAROHAN` | Property tax assessment, building permissions, zoning compliance |
+| `SURVEYOR_DEMO_01` | **Cadastral Surveyor** | `PP/NVN/SRY/AAROHAN` | Cadastral boundary validation, area re-measurement, GIS coordinates |
+| `ADMIN_DEMO_01` | **System Administrator**| Global Scope | System audits, user management, global GIS registry inspection |
+
+---
+
+## 🔌 API Endpoints Overview
+
+The backend exposes a secure, high-performance RESTful API documented via OpenAPI:
+
+### Authentication (`/api/v1/auth`)
+- `POST /api/v1/auth/login` - Authenticate with username and password; returns JWT access tokens.
+- `GET /api/v1/auth/me` - Retrieve authenticated user profile, assigned role, and jurisdiction scope.
+
+### Parcel Management (`/api/v1/parcels`)
+- `GET /api/v1/parcels` - Search and filter parcel registry by ULPIN, survey plot, or owner.
+- `GET /api/v1/parcels/{ulpin}` - Retrieve 360° unified parcel profile across all 6 departments.
+- `GET /api/v1/parcels/my-parcels` - Fetch parcels linked to the authenticated citizen.
+- `GET /api/v1/parcels/jurisdiction` - Fetch parcels under the logged-in officer's administrative boundary.
+
+### GIS & Spatial Services (`/api/v1/gis`)
+- `GET /api/v1/gis/parcels.geojson` - Return GeoJSON FeatureCollection of surveyed cadastral boundaries.
+- `GET /api/v1/gis/roads.geojson` - Vector layer of bounding road networks and access corridors.
+
+### Correction Workflows (`/api/v1/applications`)
+- `POST /api/v1/applications` - File a data-correction application for a specific parcel attribute.
+- `GET /api/v1/applications/my` - Citizen track application status and officer remarks.
+- `GET /api/v1/applications/queue` - Officer review queue for pending jurisdiction requests.
+- `POST /api/v1/applications/{id}/action` - Approve, reject, or request information with audit recording.
+
+### Audit & Governance (`/api/v1/admin`)
+- `GET /api/v1/admin/audit-logs` - Query cryptographic audit event stream with filterable timestamps.
+
+---
+
+## 📁 Repository Structure
+
+```
+Bhoome/
+├── .env.example                     # Environment configuration template
+├── .gitignore                       # Standard git ignore definitions
+├── docker-compose.yml               # Multi-container orchestration (DB, GeoServer, App, UI)
+├── README.md                        # Master project documentation
+│
+├── backend/                         # FastAPI Application Core
+│   ├── Dockerfile                   # Python 3.12 container specification
+│   ├── requirements.txt             # Python dependencies
+│   └── app/
+│       ├── main.py                  # API entry point & middleware
+│       ├── database.py              # Async SQLAlchemy engine configuration
+│       ├── models.py                # PostGIS & ORM data models
+│       ├── schemas.py               # Pydantic request/response schemas
+│       ├── auth.py                  # JWT authentication & password hashing
+│       ├── cli.py                   # Data ingestion and database seed CLI
+│       └── routers/                 # Modular API route controllers
+│           ├── admin.py             # Administrative governance routes
+│           ├── applications.py      # Mutation & correction workflow routes
+│           ├── auth.py              # User authentication routes
+│           ├── departments.py       # Departmental integration handlers
+│           ├── gis.py               # GeoJSON & spatial endpoint handlers
+│           └── parcels.py           # Core parcel registry routes
+│
+├── frontend/                        # React + TypeScript Web Client
+│   ├── Dockerfile                   # Node/Vite web server container
+│   ├── package.json                 # Frontend dependencies & scripts
+│   ├── tailwind.config.js           # Tailwind CSS configuration
+│   └── src/
+│       ├── components/              # Reusable UI & GIS Map components
+│       │   ├── Layout.tsx           # Dashboard shell & navigation
+│       │   ├── Map.tsx              # OpenLayers GIS interactive map engine
+│       │   └── UniversalMapComponent.tsx # Master spatial cadastral viewer
+│       ├── pages/                   # Application views
+│       │   ├── Landing.tsx          # Public landing portal
+│       │   ├── Login.tsx            # Role-based login interface
+│       │   ├── Dashboard.tsx        # Citizen & Officer dashboards
+│       │   ├── ParcelDetails.tsx    # 360-degree unified parcel view
+│       │   ├── ReviewQueue.tsx      # Discrepancy & workflow queue
+│       │   └── UniversalMap.tsx     # Full-screen GIS cadastral portal
+│       └── utils/api.ts             # Axios HTTP client with auth interceptors
+│
+├── data/                            # Cadastral & Departmental Datasets
+│   ├── landstack_synthetic_parcels_100.geojson  # Spatial polygon geometries
+│   ├── landstack_synthetic_records_100.csv      # Tabular multi-department records
+│   └── landstack_synthetic_records_100.json     # Normalized JSON dataset
+│
+└── docs/
+    └── images/                      # High-resolution platform screenshots
+        ├── landing-portal.png
+        ├── citizen-dashboard.png
+        ├── officer-jurisdiction.png
+        ├── officer-review-queue.png
+        └── universal-gis-map.png
+```
+
+---
+
+## 🔮 Strategic Roadmap
+
+- [ ] **State & National API Gateway Integration**: Connect live gateways with Aadhaar, state Bhoomi/e-Dharani portals, and CERSAI.
+- [ ] **Blockchain Notarization**: Append-only cryptographic anchoring of finalized property deeds using smart contracts.
+- [ ] **AI Cadastral Boundary Validation**: Computer vision algorithms cross-referencing satellite imagery and drone ortho-mosaics against cadastral survey records.
+- [ ] **Dispute Risk Scoring**: Automated risk flags identifying parcels subject to active civil litigation or overlapping claims.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+---
+
+<div align="center">
+  <sub>Engineered for modern, transparent, and spatial-first land administration.</sub>
+</div>

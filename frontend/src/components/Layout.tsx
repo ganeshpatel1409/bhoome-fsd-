@@ -58,7 +58,7 @@ const Layout = () => {
   };
 
   // Helper for active navigation link
-  const isActive = (path: str) => location.pathname === path;
+  const isActive = (path: string) => location.pathname === path;
 
   // Extract initials for collapsed user avatar
   const getUserInitials = (name?: string) => {
